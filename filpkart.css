@@ -1,0 +1,58 @@
+*{
+    margin: 8px;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo,.travel{
+    display: inline-block;
+    font-style: italic;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.location{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 70%;
+     border-radius: 10px;
+}
+.logo{
+    background-color: yellow;
+}
+.travel{
+    background-color: #e2e2e2;
+}
+.middle input{
+    border: 2px solid blue;
+    outline: none;
+    padding: 10px;
+    width: 80%;
+}
+.bottom .box{
+    display: inline-block;
+    width: 60px;
+    height: 30px;
+    background-color: blue;
+}
+#hero .image img{
+    border-radius: 8px;
+    height:200px;
+    width:350px;
+}
+.container {
+    width: 100%;
+    height: 200px;
+    background-color: yellowgreen;
+
+}
+footer {
+    background-color: black;
+    color: white;
+}
+.description, .about, .help {
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 15%;
+}
